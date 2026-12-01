@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lapis Hujan Bogor — Lembutnya Bikin Kangen | Oleh-Oleh Kue Lapis &amp; Bolu Talas</title>
+  <meta name="description" content="Lapis Hujan Bogor menyajikan kue lapis talas khas Bogor, bolu talas lembut, dan hampers oleh-oleh sejak 2018. Dibuat dari talas asli petani Bogor, topping melimpah, halal &amp; higienis.">
+
+  <!-- Meta Tag Open Graph untuk berbagi di media sosial & WhatsApp -->
+  <meta property="og:title" content="Lapis Hujan Bogor — Lembutnya Bikin Kangen">
+  <meta property="og:description" content="Oleh-oleh khas Bogor favorit keluarga &amp; kantoran: Lapis Talas Original Keju, Cokelat, Lapis Bogor Brownies Keju, Bolu Talas Premium, hingga Hampers Eksklusif.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+
+  <!-- Favicon Logo Lapis Hujan Bogor -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo-lapis-hujan-ikon.svg">
+
+  <!-- Google Fonts: Playfair Display (Judul) & DM Sans (Isi), dengan fallback aman -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Tautan lompat cepat untuk aksesibilitas keyboard -->
+  <a class="skip-link" href="#produk">Langsung ke Daftar Produk</a>
+
+  <!-- ==================== 1. NAVBAR STICKY ==================== -->
+  <header class="navbar-wrapper" id="navbar">
+    <nav class="navbar container" aria-label="Navigasi Utama">
+      <a href="#beranda" class="navbar-brand" aria-label="Lapis Hujan Bogor - Beranda">
+        <img
+          src="assets/logo-lapis-hujan-bogor.svg"
+          alt="Lapis Hujan Bogor — Lembutnya Bikin Kangen"
+          width="749"
+          height="244"
+          class="brand-logo-img"
+        >
+      </a>
+
+      <!-- Menu Navigasi Desktop & Drawer HP -->
+      <ul class="nav-links" id="navMenu">
+        <li><a href="#beranda" class="nav-link active" data-section="beranda">Beranda</a></li>
+        <li><a href="#produk" class="nav-link" data-section="produk">Produk</a></li>
+        <li><a href="#cerita" class="nav-link" data-section="cerita">Cerita Kami</a></li>
+        <li><a href="#testimoni" class="nav-link" data-section="testimoni">Testimoni</a></li>
+        <li><a href="#kontak" class="nav-link" data-section="kontak">Kontak</a></li>
+        <li class="nav-mobile-cta">
+          <a href="#produk" class="btn btn-primary btn-block">Pesan Sekarang</a>
+        </li>
+      </ul>
+
+      <!-- Aksi Kanan: Keranjang, Pesan Sekarang, & Tombol Hamburger -->
+      <div class="navbar-actions">
+        <button type="button" class="cart-trigger" id="cartOpenBtn" aria-label="Buka keranjang belanja" aria-controls="cartDrawer" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-badge" id="cartBadge" aria-live="polite">0</span>
+        </button>
+
+        <a href="#produk" class="btn btn-primary btn-nav-cta">Pesan Sekarang</a>
+
+        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Buka menu navigasi" aria-controls="navMenu" aria-expanded="false">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== 2. HEADER / HERO ==================== -->
+    <section class="hero section" id="beranda">
+      <div class="hero-accent" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content fade-in">
+            <span class="hero-tagline-pill">Oleh-Oleh Khas Kota Hujan Sejak 2018</span>
+            <h1 class="hero-title">Lapis Talas Hangat, <span>Lembutnya Bikin Kangen</span></h1>
+            <p class="hero-subtitle">
+              Dipanggang segar setiap pagi dari umbi talas pilihan petani lokal Bogor. Harum talas dan keju parutnya yang melimpah siap menemani momen kumpul keluarga, buah tangan wisatawan, hingga hampers kantor berkesan.
+            </p>
+            <div class="hero-buttons">
+              <a href="#produk" class="btn btn-primary btn-lg">Lihat Produk</a>
+              <a href="#kontak" class="btn btn-outline btn-lg js-wa-hero">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+                Pesan via WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual fade-in">
+            <div class="hero-image-card">
+              <!-- Logo emblem resmi Lapis Hujan Bogor di Hero (dapat diganti foto asli produk Anda) -->
+              <img
+                id="heroImage"
+                src="assets/logo-lapis-hujan-emblem.svg"
+                alt="Logo emblem resmi Lapis Hujan Bogor — Lembutnya Bikin Kangen"
+                width="600"
+                height="720"
+                class="hero-emblem-img"
+              >
+              <div class="hero-floating-badge">
+                <span class="badge-dot" aria-hidden="true"></span>
+                <span>Freshly Baked Setiap Pagi</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Poin Keunggulan Berikon -->
+        <div class="features-grid fade-in" aria-label="Keunggulan Lapis Hujan Bogor">
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="M9 12l2 2 4-4"></path>
+              </svg>
+            </div>
+            <div>
+              <h2 class="feature-title">Talas Asli Bogor</h2>
+              <p class="feature-desc">Diolah dari umbi talas pilihan langsung dari kebun mitra petani Bogor.</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </div>
+            <div>
+              <h2 class="feature-title">Lembut di Setiap Gigitan</h2>
+              <p class="feature-desc">Tekstur bolu dan lapis yang empuk, lembap, serta tidak seret di tenggorokan.</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <div>
+              <h2 class="feature-title">Topping Melimpah</h2>
+              <p class="feature-desc">Parutan keju cheddar, cokelat premium, dan krim lembut yang tidak pelit.</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </div>
+            <div>
+              <h2 class="feature-title">Halal dan Higienis</h2>
+              <p class="feature-desc">Tanpa pengawet buatan, diproduksi bersih dengan standar mutu terjaga.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. PRODUK ==================== -->
+    <section class="section section-alt" id="produk">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-kicker">Menu Pilihan</span>
+          <h2 class="section-title">Oleh-Oleh &amp; Hampers Favorit</h2>
+          <p class="section-desc">
+            Pilih varian kesukaan keluarga atau paket hampers untuk rekan kerja. Atur jumlahnya, lalu tambah ke keranjang atau pesan langsung via WhatsApp.
+          </p>
+        </div>
+
+        <!-- Tab Filter Kategori Produk -->
+        <div class="filter-tabs fade-in" role="tablist" aria-label="Filter kategori produk">
+          <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-filter="semua">Semua</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="lapis">Lapis</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="bolu">Bolu</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="hampers">Hampers</button>
+        </div>
+
+        <!-- Grid Kartu Produk (diisi oleh script.js dari array PRODUK_DATA) -->
+        <div class="products-grid" id="productsGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. CERITA KAMI ==================== -->
+    <section class="section" id="cerita">
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-visual fade-in">
+            <div class="story-card-decor">
+              <div class="story-badge">Berdiri Sejak 2018</div>
+              <!-- GANTI FOTO DAPUR/TOKO: Ubah src dengan foto dapur/proses pembuatan asli jika tersedia -->
+              <img
+                id="storyImage"
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 432'%3E%3Cdefs%3E%3ClinearGradient id='sbg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%237B5EA7'/%3E%3Cstop offset='100%25' stop-color='%23553D7A'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='540' height='432' rx='28' fill='url(%23sbg)'/%3E%3Ccircle cx='440' cy='88' r='58' fill='%23F4B942' opacity='0.28'/%3E%3Ccircle cx='96' cy='340' r='74' fill='%23FFF8EE' opacity='0.12'/%3E%3Cg transform='translate(105,112)'%3E%3Crect x='30' y='80' width='270' height='150' rx='20' fill='%23FFF8EE'/%3E%3Crect x='50' y='105' width='230' height='26' rx='8' fill='%237B5EA7' opacity='0.9'/%3E%3Crect x='50' y='138' width='230' height='26' rx='8' fill='%23F4B942'/%3E%3Crect x='50' y='171' width='230' height='26' rx='8' fill='%237B5EA7' opacity='0.9'/%3E%3Cpath d='M165 18 C120 18 90 52 90 80 L240 80 C240 52 210 18 165 18 Z' fill='%23F4B942' opacity='0.95'/%3E%3Ctext x='165' y='62' text-anchor='middle' font-family='Georgia, serif' font-size='20' font-weight='bold' fill='%233B2A20'%3EDapur Bogor%3C/text%3E%3C/g%3E%3Ctext x='270' y='392' text-anchor='middle' font-family='sans-serif' font-size='18' fill='%23FFF8EE' opacity='0.92'%3EDari Talas Petani Lokal ke Kotak Oleh-Oleh Rapi%3C/text%3E%3C/svg%3E"
+                alt="Ilustrasi dapur Lapis Hujan Bogor yang mengolah talas petani lokal menjadi kue lapis rapi"
+                width="540"
+                height="432"
+              >
+            </div>
+          </div>
+
+          <div class="story-content fade-in">
+            <span class="section-kicker">Cerita Kami</span>
+            <h2 class="section-title">Kehangatan Dapur Bogor Sejak 2018</h2>
+            <p class="story-text">
+              Berawal dari dapur keluarga di Kota Hujan pada tahun 2018, <strong>Lapis Hujan Bogor</strong> lahir dari keinginan sederhana: menghadirkan oleh-oleh khas Bogor yang selalu terasa hangat saat dibawa pulang ke meja makan.
+            </p>
+            <p class="story-text">
+              Kami bermitra langsung dengan petani talas lokal Bogor untuk menjaga aroma khas dan warna ungu alaminya. Setiap loyang dipanggang tanpa bahan pengawet, diberi topping melimpah, lalu dikemas rapi dalam kotak kokoh dan pita cantik—aman dibawa perjalanan kereta, mobil, maupun dijadikan hampers kantor.
+            </p>
+
+            <!-- 3 Angka Statistik Singkat -->
+            <div class="stats-grid" aria-label="Pencapaian Lapis Hujan Bogor">
+              <div class="stat-item">
+                <span class="stat-number">2018</span>
+                <span class="stat-label">Tahun Berdiri di Bogor</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Talas Pilihan Petani Lokal</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">50.000+</span>
+                <span class="stat-label">Kotak Oleh-Oleh Terjual</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. TESTIMONI ==================== -->
+    <section class="section section-alt" id="testimoni">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-kicker">Kata Pelanggan</span>
+          <h2 class="section-title">Manisnya Cerita dari Mereka</h2>
+          <p class="section-desc">
+            Ribuan wisatawan, pekerja kantoran, dan keluarga telah menjadikan Lapis Hujan Bogor sebagai oleh-oleh andalan setiap kali berkunjung ke Bogor.
+          </p>
+        </div>
+
+        <div class="testimonials-grid fade-in">
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="Rating 5 dari 5 bintang">
+              ★★★★★
+            </div>
+            <blockquote class="testimonial-quote">
+              “Tekstur Lapis Talas Original Kejunya beneran lembut dan nggak bikin seret. Kejunya tebal sampai pinggir! Pulang liburan dari Bogor wajib bawa minimal tiga kotak buat keluarga di rumah.”
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">RN</div>
+              <div>
+                <p class="author-name">Ratna Ningsih</p>
+                <p class="author-city">Jakarta Selatan · Wisatawan Keluarga</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="Rating 5 dari 5 bintang">
+              ★★★★★
+            </div>
+            <blockquote class="testimonial-quote">
+              “Minggu lalu pesan 15 paket Hampers Mini untuk apresiasi klien kantor di Sudirman. Kemasannya rapi, elegan, dan semua tim suka sama kue-kuenya yang gurih serta manis pas.”
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">DP</div>
+              <div>
+                <p class="author-name">Dimas Pratama</p>
+                <p class="author-city">Tangerang · Staf HR &amp; GA</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="Rating 5 dari 5 bintang">
+              ★★★★★
+            </div>
+            <blockquote class="testimonial-quote">
+              “Bolu Talas Keju Premiumnya juara! Harum talasnya terasa alami, manisnya pas di lidah orang tua. Pesan lewat WhatsApp juga cepat tanggap, langsung dikirim di hari yang sama.”
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">SW</div>
+              <div>
+                <p class="author-name">Siti Wulandari</p>
+                <p class="author-city">Bandung · Pelanggan Tetap</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. KONTAK ==================== -->
+    <section class="section" id="kontak">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-kicker">Kunjungi &amp; Hubungi Kami</span>
+          <h2 class="section-title">Pesan Langsung atau Mampir ke Toko</h2>
+          <p class="section-desc">
+            Ingin konsultasi pesanan hampers kantor atau cek stok hari ini? Kirim pesan lewat form di bawah atau kunjungi gerai kami di pusat Kota Bogor.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Kolom Kiri: Info Toko + Peta -->
+          <div class="contact-info-col fade-in">
+            <div class="contact-card">
+              <h3 class="contact-card-title">Informasi Toko</h3>
+              <ul class="contact-list">
+                <li>
+                  <span class="contact-icon" aria-hidden="true">📍</span>
+                  <div>
+                    <strong>Alamat Toko</strong>
+                    <p>Jl. Pajajaran No. 88, Bogor Tengah, Kota Bogor, Jawa Barat 16143</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">🕒</span>
+                  <div>
+                    <strong>Jam Buka</strong>
+                    <p>Setiap Hari, 07.00 – 21.00 WIB</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">💬</span>
+                  <div>
+                    <strong>WhatsApp Pemesanan</strong>
+                    <p><a href="#kontak" class="text-link js-wa-number-link" id="waDisplayLink">0821-2315-6564</a></p>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">📱</span>
+                  <div>
+                    <strong>Media Sosial</strong>
+                    <p class="social-inline">
+                      <a href="https://instagram.com/lapishujanbogor" target="_blank" rel="noopener noreferrer" class="text-link">Instagram: @lapishujanbogor</a>
+                      <span aria-hidden="true"> · </span>
+                      <a href="https://tiktok.com/@lapishujanbogor" target="_blank" rel="noopener noreferrer" class="text-link">TikTok: @lapishujanbogor</a>
+                    </p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Peta Lokasi Kota Bogor (Placeholder interaktif bebas error pihak ketiga; komentar panduan iframe tersedia) -->
+            <!-- PANDUAN GANTI GOOGLE MAPS IFRAME:
+                 Jika ingin memakai Google Maps embed langsung saat sudah online/hosting, ganti div .map-placeholder di bawah dengan:
+                 <iframe title="Peta Lokasi Lapis Hujan Bogor" src="URL_EMBED_GOOGLE_MAPS_ANDA" width="100%" height="240" style="border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            -->
+            <div class="map-placeholder" role="region" aria-label="Peta lokasi toko di Kota Bogor">
+              <div class="map-graphic" aria-hidden="true">
+                <div class="map-road-h"></div>
+                <div class="map-road-v"></div>
+                <span class="map-landmark map-landmark-1">Kebun Raya Bogor</span>
+                <span class="map-landmark map-landmark-2">Tugu Kujang</span>
+                <div class="map-pin-wrapper">
+                  <span class="map-pin">📍</span>
+                  <span class="map-pin-label">Lapis Hujan Bogor</span>
+                </div>
+              </div>
+              <div class="map-footer">
+                <div>
+                  <strong>Dekat Tugu Kujang &amp; Kebun Raya</strong>
+                  <span>5 menit dari Pintu Tol Jagorawi Bogor</span>
+                </div>
+                <a href="https://maps.google.com/?q=Jalan+Pajajaran+Kota+Bogor+Jawa+Barat" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  Buka Maps
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: Form Kontak ke WhatsApp -->
+          <div class="contact-form-col fade-in">
+            <div class="contact-card form-card">
+              <h3 class="contact-card-title">Kirim Pesan Cepat ke WhatsApp</h3>
+              <p class="form-subtitle">Tanyakan stok harian, ongkos kirim area Jabodetabek, atau penawaran hampers perusahaan.</p>
+
+              <form id="contactForm" novalidate>
+                <div class="form-group">
+                  <label for="contactName">Nama Lengkap <span class="required-mark">*</span></label>
+                  <input type="text" id="contactName" name="nama" placeholder="Contoh: Budi Santoso" autocomplete="name" required>
+                  <span class="form-error" id="contactNameError" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactMessage">Pesan atau Pertanyaan <span class="required-mark">*</span></label>
+                  <textarea id="contactMessage" name="pesan" rows="5" placeholder="Contoh: Halo, saya mau tanya stok Lapis Talas Original Keju dan paket hampers untuk acara kantor hari Jumat..." required></textarea>
+                  <span class="form-error" id="contactMessageError" role="alert"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block btn-lg">
+                  Kirim Pesan via WhatsApp
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 7. FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img
+          src="assets/logo-lapis-hujan-ikon.svg"
+          alt="Ikon Lapis Hujan Bogor"
+          width="48"
+          height="48"
+          class="footer-logo-icon"
+        >
+        <div>
+          <p class="footer-logo">Lapis Hujan Bogor</p>
+          <p class="footer-tagline">Lembutnya Bikin Kangen · Oleh-Oleh Khas Kota Hujan</p>
+        </div>
+      </div>
+
+      <div class="footer-links" aria-label="Tautan Media Sosial">
+        <a href="https://instagram.com/lapishujanbogor" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://tiktok.com/@lapishujanbogor" target="_blank" rel="noopener noreferrer">TikTok</a>
+        <a href="#kontak" class="js-wa-footer">WhatsApp</a>
+      </div>
+
+      <p class="footer-copy">&copy; <span id="currentYear">2026</span> Lapis Hujan Bogor. Seluruh hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- Tombol WhatsApp Melayang (Floating) di Pojok Kanan Bawah -->
+  <a href="#kontak" class="floating-wa js-wa-floating" aria-label="Hubungi Lapis Hujan Bogor melalui WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+    </svg>
+    <span class="floating-wa-label">Chat Kami</span>
+  </a>
+
+  <!-- ==================== PANEL KERANJANG MINI (DRAWER) ==================== -->
+  <div class="cart-backdrop" id="cartBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle" hidden>
+    <div class="cart-header">
+      <div>
+        <h2 id="cartDrawerTitle" class="cart-title">Keranjang Belanja</h2>
+        <p class="cart-subtitle">Atur pesanan oleh-oleh Anda</p>
+      </div>
+      <button type="button" class="cart-close-btn" id="cartCloseBtn" aria-label="Tutup keranjang">
+        &times;
+      </button>
+    </div>
+
+    <div class="cart-body" id="cartItemsContainer">
+      <!-- Daftar item keranjang dirender secara dinamis oleh script.js -->
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-customer-fields">
+        <div class="cart-field">
+          <label for="cartCustomerName">Nama Pemesan (opsional)</label>
+          <input type="text" id="cartCustomerName" placeholder="Contoh: Andi Wijaya">
+        </div>
+        <div class="cart-field">
+          <label for="cartCustomerAddress">Alamat / Catatan Ambil di Toko</label>
+          <input type="text" id="cartCustomerAddress" placeholder="Contoh: Jl. Sudirman, Bogor / Ambil di toko">
+        </div>
+      </div>
+
+      <div class="cart-summary-row">
+        <span>Total Pesanan</span>
+        <strong class="cart-total-price" id="cartTotalPrice">Rp0</strong>
+      </div>
+
+      <button type="button" class="btn btn-primary btn-block btn-lg" id="cartCheckoutBtn" disabled>
+        Pesan via WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- Toast Notifikasi Ringan saat Item Ditambahkan -->
+  <div class="toast-notification" id="toastNotification" role="status" aria-live="polite" hidden>
+    <span id="toastMessage">Produk ditambahkan ke keranjang</span>
+    <button type="button" class="toast-action" id="toastOpenCartBtn">Lihat Keranjang</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
